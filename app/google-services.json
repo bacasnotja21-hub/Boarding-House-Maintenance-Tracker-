@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "916995230822",
+    "project_id": "boarding-maintenance-tracker",
+    "storage_bucket": "boarding-maintenance-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916995230822:android:b6ddba8d58b81bf15b71a7",
+        "android_client_info": {
+          "package_name": "com.example.boardinghousemaintenancetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIMvzdAAdCUFxOvezF2BSjii-kADlZ5CY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
