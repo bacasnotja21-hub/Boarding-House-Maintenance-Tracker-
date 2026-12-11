@@ -38,16 +38,10 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
 
-    // Firebase BoM
+    // Firebase
     implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
-
-    // Firebase Authentication
     implementation("com.google.firebase:firebase-auth")
-
-    // Firebase Realtime Database
     implementation("com.google.firebase:firebase-database")
-
-    // Firebase Analytics
     implementation("com.google.firebase:firebase-analytics")
 
     testImplementation(libs.junit)

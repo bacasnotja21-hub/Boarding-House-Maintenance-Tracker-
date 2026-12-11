@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STAYFIX"
+            android:textColor="#218363"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BOARDING HOUSE MAINTENANCE TRACKER"
+            android:textColor="#66716B"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="35dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create an Account"
+            android:textColor="#202923"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register as a tenant to manage your maintenance requests."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="22dp" />
+
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your full name"
+            android:inputType="textPersonName"
+            android:padding="14dp"
+            android:backgroundTint="#218363"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/emailInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your email"
+            android:inputType="textEmailAddress"
+            android:padding="14dp"
+            android:backgroundTint="#218363"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/roomNumberInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your room number"
+            android:inputType="text"
+            android:padding="14dp"
+            android:backgroundTint="#218363"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/passwordInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Create a password"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:backgroundTint="#218363"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/confirmPasswordInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Confirm your password"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:backgroundTint="#218363"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/createAccountButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CREATE ACCOUNT"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#218363" />
+
+        <Button
+            android:id="@+id/backToLoginButton"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="BACK TO LOGIN"
+            android:textColor="#218363"
+            android:backgroundTint="#DDEFE7"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

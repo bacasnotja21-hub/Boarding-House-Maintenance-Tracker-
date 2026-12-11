@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="#FFFFFF"
+    android:elevation="2dp"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/item_request_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Leaking Faucet"
+        android:textColor="#202B25"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/item_request_category"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Plumbing"
+        android:textColor="#66736C"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/item_request_location"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Room 101"
+        android:textColor="#66736C"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/item_request_priority"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Priority: Normal"
+        android:textColor="#237A57"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/item_request_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Status: Submitted"
+        android:textColor="#34443A"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/item_request_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Submitted: Date"
+        android:textColor="#89948D"
+        android:textSize="12sp" />
+
+</LinearLayout>

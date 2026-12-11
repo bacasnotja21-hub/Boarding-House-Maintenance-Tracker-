@@ -1,4 +1,4 @@
-package com.example.stayfix
+package com.example.boardinghousemaintenancetracker
 
 object StayFixPermissions {
 

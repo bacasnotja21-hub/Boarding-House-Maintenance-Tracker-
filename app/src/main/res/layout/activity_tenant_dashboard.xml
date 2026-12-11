@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STAYFIX"
+            android:textColor="#237A57"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Tenant Dashboard"
+            android:textColor="#202B25"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tenantWelcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Welcome, Tenant!"
+            android:textColor="#66736C"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/createRequestButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#237A57"
+            android:text="CREATE MAINTENANCE REQUEST"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/myRequestsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#DDECE3"
+            android:text="MY REQUESTS"
+            android:textColor="#237A57" />
+
+        <Button
+            android:id="@+id/tenantClosedHistoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#DDECE3"
+            android:text="CLOSED REQUEST HISTORY"
+            android:textColor="#237A57" />
+
+        <Button
+            android:id="@+id/tenantLogoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="LOG OUT" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,4 +1,4 @@
-package com.example.stayfix
+package com.example.boardinghousemaintenancetracker
 
 enum class UserRole(val value: String) {
     TENANT("Tenant"),
@@ -7,7 +7,9 @@ enum class UserRole(val value: String) {
 
     companion object {
         fun fromString(value: String): UserRole? {
-            return entries.find { it.value.equals(value, ignoreCase = true) }
+            return values().find {
+                it.value.equals(value, ignoreCase = true)
+            }
         }
     }
 }
